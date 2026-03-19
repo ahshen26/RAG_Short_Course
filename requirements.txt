@@ -1,0 +1,6 @@
+python-docx
+requests
+numpy
+torch
+transformers
+huggingface_hub

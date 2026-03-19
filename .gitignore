@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+myenv/
+venv/
+protocol_rag_index_store/
+paragraph_embs_cache.pkl
+updated_protocol.docx
